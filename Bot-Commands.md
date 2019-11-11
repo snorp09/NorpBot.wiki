@@ -12,4 +12,4 @@ The commands aren't first character case-sensitive. (E.g. !norp will work. !NoRp
 
 `!Offline` Will preform a instant shutdown of the bot. If you close the server, the bot appear online for a bit longer.
 
-`!Roll "Number" ` Will generate a number inbetween 1 and number specified.
+`!Roll "Number"` Will generate a number inbetween 1 and number specified.
